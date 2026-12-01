@@ -231,3 +231,45 @@ button:hover {
         font-size: 23px; 
     }
 }
+
+/* TELAS DE INSTRUÇÕES E CRÉDITOS */
+.tela-instrucao {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px 15px;
+}
+
+.cartao-informativo {
+    background-color: #f7c1df;
+    border: 5px solid #eb168b;
+    border-radius: 20px;
+    padding: 30px;
+    width: min(550px, 95%);
+    box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+}
+
+.cartao-informativo h1 {
+    color: #2d0b53;
+    font-size: 35px;
+    margin-bottom: 25px;
+}
+
+.cartao-informativo p {
+    color: #2d0b53;
+    font-size: 18px;
+    margin: 18px 0;
+    line-height: 1.5;
+}
+
+.cartao-informativo .turma {
+    font-weight: bold;
+    font-size: 23px;
+    color: #eb168b;
+    margin-top: 25px;
+}
+
+.cartao-informativo button {
+    margin-top: 15px;
+}
