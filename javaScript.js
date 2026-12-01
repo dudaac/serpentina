@@ -33,10 +33,28 @@ function mostrar(id) {
     document.getElementById(id).classList.remove("escondido");
 }
 
+
+// Navegação entre as telas iniciais
 function mostrarEscolha() {
     esconder("inicio");
+    mostrar("comoJogar");
+}
+
+function mostrarCreditos() {
+    esconder("comoJogar");
+    mostrar("creditos");
+}
+
+function irParaEscolha() {
+    esconder("creditos");
     mostrar("escolha");
 }
+
+function voltarComoJogar() {
+    esconder("creditos");
+    mostrar("comoJogar");
+}
+
 
 function selecionarMinhoca(cor) {
     corEscolhida = true;
@@ -264,6 +282,7 @@ function encerrarJogo(texto) {
     }
 }
 
+
 function voltarInicio() {
     clearInterval(intervaloDoJogo);
     pararConfetes();
@@ -273,6 +292,9 @@ function voltarInicio() {
     esconder("jogo");
     esconder("escolha");
     esconder("niveis");
+    esconder("comoJogar");
+    esconder("creditos");
+
     mostrar("inicio");
 }
 
