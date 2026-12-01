@@ -80,8 +80,52 @@
             <button onclick="voltarInicio()">MENU</button>
         </div>
 
-        <p>Use as setas do teclado para movimentar.</p>
+        
     </div>
+    
+<!-- TELA COMO JOGAR -->
+<div id="comoJogar" class="tela tela-instrucao escondido">
+    <div class="cartao-informativo">
+        <h1>COMO JOGAR?</h1>
+
+        <p>🐛 Controle sua minhoca usando as setas do teclado.</p>
+
+        <p>🥕 Colete cenouras para aumentar sua pontuação.</p>
+
+        <p>🍔 Coma hambúrgueres para aumentar a largura da minhoca.</p>
+
+        <p>⚠️ Desvie dos obstáculos, das paredes e do próprio corpo.</p>
+
+        <p>🏆 Para vencer, alcance 10 cenouras ou a largura máxima de 40.</p>
+
+        <p>🎮 Escolha entre os níveis fácil, médio e difícil.</p>
+
+        <button onclick="mostrarCreditos()">CONTINUAR</button>
+        <button onclick="voltarInicio()">VOLTAR</button>
+    </div>
+</div>
+
+<!-- TELA DE CRÉDITOS -->
+<div id="creditos" class="tela tela-instrucao escondido">
+    <div class="cartao-informativo">
+        <h1>CRÉDITOS</h1>
+
+        <p>Desenvolvido por:</p>
+
+        <p>Maria Clara</p>
+        <p>Maria Eduarda</p>
+        <p>Queren</p>
+
+        <p class="turma">Turma 2º Info</p>
+
+        <p>IFSP - Campus Itapetininga</p>
+        <p>2026</p>
+
+        <button onclick="irParaEscolha()">COMEÇAR!</button>
+        <button onclick="voltarComoJogar()">VOLTAR</button>
+    </div>
+</div>
+
 
     <script src="javaScript.js"></script>
 </body>
